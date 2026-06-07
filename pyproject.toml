@@ -1,0 +1,7 @@
+[project]
+name = "microtiler"
+version = "0.1.0"
+description = "World's Smallest Tile Server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []

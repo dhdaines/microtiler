@@ -1,0 +1,19 @@
+<html>
+  <head>
+<title>Microtiler</title>
+<script src="https://unpkg.com/maplibre-gl@^5.24.0/dist/maplibre-gl.js"></script>
+<link href="https://unpkg.com/maplibre-gl@^5.24.0/dist/maplibre-gl.css" rel="stylesheet" />
+</head>
+<body>
+<h1>Microtiler</h1>
+<div id="map" style="width: 100%; height: calc(100% - 5em);"></div>
+<script>
+  const map = new maplibregl.Map({
+    style: 'http://localhost:8000/style.json',
+    zoom: 13,
+    center: [-74.25, 46.06],
+    container: 'map',
+  })
+</script>
+</body>
+</html>
