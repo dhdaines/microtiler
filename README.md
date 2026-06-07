@@ -11,8 +11,8 @@ even need a lot of tiles, so it makes sense to just serve them
 statically like [OpenFreeMap](https://openfreemap.org/quick_start/)
 does, except directly from your application/reverse proxy/whatever.
 
-Why not just self-host a copy OpenFreeMap?  Well, that's super cool if
-you need tiles for large and/or arbitrary regions of the planet...
+Why not just self-host OpenFreeMap?  Well, that's super cool if you
+need tiles for large and/or arbitrary regions of the planet...
 
 ...which we've already established that you don't (otherwise, why are you
 here?)
