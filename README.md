@@ -79,9 +79,10 @@ for now, make sure to hold onto these files
 `water-polygons-split-3857.zip`) to avoid excessive network traffic.
 
 This creates the tiles in MBTiles format, which is actually a SQLite
-database containing metadata some binary blobs (which are actually
-gzip-compressed tiles in some mysterious protobuf format), and a table
-mapping these binary blobs to `z,x,y` coordinates.
+database containing key/value and JSON metadata, some binary blobs
+(which are actually gzip-compressed tiles in some mysterious protobuf
+format), and a table mapping these binary blobs to `z,x,y`
+coordinates.
 
 You can view these with `tileserver-gl-light`, but since it has a
 slightly broken CLI, you might want to convert them to the somewhat
@@ -175,3 +176,10 @@ this:
 
 ## Deployment with nginx
 
+It's relatively simple to reproduce the above special handling of
+tiles when using `nginx` as either a static server or reverse proxy:
+
+    location ~ \.pbf$ {
+             add_header Content-Type application/x-protobuf;
+             add_header Content-Encoding gzip;
+    }
