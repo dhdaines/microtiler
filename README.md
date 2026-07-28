@@ -32,19 +32,19 @@ which will just do this for you:
 
 You can also get multiple municipalities:
 
-    python microtiler/download.py --muni Sainte-Adèle Piedmont --Prévost -o data.osm.pbf
+    python microtiler/download.py --muni Sainte-Adèle Prévost -o data.osm.pbf
 
 Or MRCs:
 
-    python microtiler/download.py --mrc "Pays-d'en-Haut" --mrc "Rivière-du-Nord" -o data.osm.pbf
+    python microtiler/download.py --mrc "Pays-d'en-Haut" "Rivière-du-Nord" -o data.osm.pbf
 
 Or CMMs:
 
     python municipal_polygons --cmm Montréal -o data.osm.pbf
 
 Or any combination of the above.  You can either specify them by name
-(this is a partial string match, so if you pass `--muni Sainte-Agathe`
-you will get both Sainte-Agathe-des-Monts and
+(this is a partial case-insensitive string match, so if you pass
+`--muni sainte-agathe` you will get both Sainte-Agathe-des-Monts and
 Sainte-Agathe-de-Lotbinière).  It also does accent folding so you
 could type "Prévost" or "Prevost".
 
