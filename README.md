@@ -41,7 +41,7 @@ Or MRCs:
 
 Or CMMs:
 
-    python municipal_polygons --cmm Montréal -o data.osm.pbf
+    python microtiler/download.py --cmm Montréal -o data.osm.pbf
 
 Or any combination of the above.  You can either specify them by name
 (this is a partial case-insensitive string match, so if you pass
