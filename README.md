@@ -25,8 +25,9 @@ associated OpenStreetMap data, which you can easily get with [OSM by
 the Slice](https://slice.openstreetmap.us/#11.24/45.9564/-74.1461),
 either manually by drawing a rectangle or polygon around the town on
 the map, or more precisely by obtaining the actual city limits from
-[Données Québec]().  For your convenience, there's now a script here
-which will just do this for you:
+[Données Québec]().  For your convenience, there's now [a
+script](./microtiler/download.py) here which will just do this for
+you:
 
     python microtiler/download.py --muni Sainte-Adèle -o data.osm.pbf
 
@@ -172,9 +173,9 @@ reason, is [just raw
 HTML](https://github.com/mapbox/tilejson-spec/tree/master/3.0.0#34-attribution)
 with all the security issues that implies.
 
-Here's [a script](./convert_metadata.py) that can do that for you:
+Here's [a script](./microtiler/convert_metadata.py) that can do that for you:
 
-    python convert_metadata.py --base-url http://localhost:8000 \
+    python microtiler/convert_metadata.py --base-url http://localhost:8000 \
         77022/metadata.json 77022/tiles.json
 
 Now you can serve tiles!  Almost!  For understandable reasons, the
@@ -198,7 +199,7 @@ class MyRequestHandler(SimpleHTTPRequestHandler):
 ```
 
 For your convenience, here's an extremely simple and
-[non-production-ready server](./serve_tiles.py) that does exactly
+[non-production-ready server](./microtiler/serve.py) that does exactly
 this:
 
     python serve_tiles.py --host localhost --port 8000 --directory 77022

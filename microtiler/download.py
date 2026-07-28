@@ -188,8 +188,6 @@ def download_osm(jobid: str, osmpath: Path, timeout: int = 600) -> None:
         LOG.info("Vérification d'état de traitement: %s", url)
         try:
             with urlopen(url) as r:
-                if not 200 <= r.status < 300:
-                    raise RuntimeError(f"Échec de SliceOSM: %r", r.status)
                 data = r.read()
                 if data:
                     result = json.loads(data)
@@ -215,7 +213,7 @@ def submit_slice_job(features: dict) -> str:
     with urlopen(
         "https://slice.openstreetmap.us/api/", data=json.dumps(data).encode("utf-8")
     ) as r:
-        if not 200 <= r.status < 300:
+        if r.status != 201:
             raise RuntimeError(f"Échec de SliceOSM: %r", r.status)
         jobid = r.read().decode("utf-8")
         LOG.info("Lancement de tâche SliceOSM ID %s", jobid)
