@@ -25,7 +25,33 @@ associated OpenStreetMap data, which you can easily get with [OSM by
 the Slice](https://slice.openstreetmap.us/#11.24/45.9564/-74.1461),
 either manually by drawing a rectangle or polygon around the town on
 the map, or more precisely by obtaining the actual city limits from
-[Données Québec]().
+[Données Québec]().  For your convenience, there's now a script here
+which will just do this for you:
+
+    python microtiler/download.py --muni Sainte-Adèle
+
+You can also get multiple municipalities:
+
+    python microtiler/download.py --muni Sainte-Adèle Piedmont --Prévost
+
+Or MRCs:
+
+    python microtiler/download.py --mrc "Pays-d'en-Haut" --mrc "Rivière-du-Nord"
+
+Or CMMs:
+
+    python municipal_polygons --cmm Montréal
+
+Or any combination of the above.  You can either specify them by name
+(this is a partial string match, so if you pass `--muni Sainte-Agathe`
+you will get both Sainte-Agathe-des-Monts and
+Sainte-Agathe-de-Lotbinière).  It also does accent folding so you
+could type "Prévost" or "Prevost".
+
+If you want to know how this works, or how to do it manually, ~ask
+Mike from Rona~ read on!
+
+### DIY tiles
 
 Since downloading the entire Shapefile and digging around with QGIS is
 a bit slow, if you know the "Code Géographique" for the city (hint:

@@ -1,0 +1,2185 @@
+{
+ "layers": [
+  {
+   "currentVersion": 11.5,
+   "cimVersion": "3.5.0",
+   "id": 0,
+   "name": "Région administrative",
+   "type": "Feature Layer",
+   "description": "Division territoriale établie pour encadrer l\u2019activité des ministères et des organismes publics.",
+   "geometryType": "esriGeometryPolygon",
+   "sourceSpatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269,
+    "xyTolerance": 8.983152841195213E-9,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -399.9999999999999,
+    "falseY": -399.9999999999999,
+    "xyUnits": 1.0000000000000001E9,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 1.4892314192838538E8,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "copyrightText": "Ministère de l'Énergie et des Ressources naturelles",
+   "parentLayer": null,
+   "subLayers": [],
+   "minScale": 0,
+   "maxScale": 0,
+   "referenceScale": 0.0,
+   "drawingInfo": {
+    "renderer": {
+     "type": "simple",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        130,
+        14,
+        28,
+        255
+       ],
+       "width": 2
+      }
+     }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": [
+     {
+      "labelExpression": "[RES_NM_REG]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1,
+      "minScale": 1200000,
+      "name": "Régionale",
+      "priority": 7,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        130,
+        14,
+        28,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        255,
+        255,
+        254,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 11,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     },
+     {
+      "labelExpression": "[RES_NM_REG]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1200001,
+      "minScale": 0,
+      "name": "Provinciale",
+      "priority": 8,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        130,
+        14,
+        28,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        255,
+        255,
+        254,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 8.5,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     }
+    ]
+   },
+   "defaultVisibility": true,
+   "extent": {
+    "xmin": -8879435.28025146,
+    "ymin": 5620161.353330964,
+    "xmax": -6337967.049041623,
+    "ymax": 8998594.895117966,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857,
+     "xyTolerance": 0.001,
+     "zTolerance": 0.001,
+     "mTolerance": 0.001,
+     "falseX": -20037700,
+     "falseY": -30241100,
+     "xyUnits": 1.4892314192838538E8,
+     "falseZ": -100000,
+     "zUnits": 10000,
+     "falseM": -100000,
+     "mUnits": 10000
+    }
+   },
+   "hasAttachments": false,
+   "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+   "displayField": "RES_CO_REG",
+   "typeIdField": null,
+   "subtypeFieldName": null,
+   "subtypeField": null,
+   "defaultSubtypeCode": null,
+   "fields": [
+    {
+     "name": "RES_CO_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_région",
+     "length": 2,
+     "domain": null
+    },
+    {
+     "name": "RES_DE_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Description",
+     "length": 40,
+     "domain": null
+    },
+    {
+     "name": "RES_NM_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_région",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "RES_CO_VER",
+     "type": "esriFieldTypeString",
+     "alias": "Version",
+     "length": 8,
+     "domain": null
+    },
+    {
+     "name": "RES_VA_SUP",
+     "type": "esriFieldTypeDouble",
+     "alias": "Superficie_km2",
+     "domain": null
+    },
+    {
+     "name": "OBJECTID",
+     "type": "esriFieldTypeOID",
+     "alias": "Numéro_séquence",
+     "domain": null
+    },
+    {
+     "name": "SHAPE",
+     "type": "esriFieldTypeGeometry",
+     "alias": "Géométrie",
+     "domain": null
+    },
+    {
+     "name": "RES_VA_PER",
+     "type": "esriFieldTypeInteger",
+     "alias": "RES_VA_PER",
+     "domain": null
+    }
+   ],
+   "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Géométrie"
+   },
+   "indexes": [
+    {
+     "name": "FDO_OBJECTID",
+     "fields": "OBJECTID",
+     "isAscending": true,
+     "isUnique": true,
+     "description": ""
+    },
+    {
+     "name": "SHAPE_INDEX",
+     "fields": "SHAPE",
+     "isAscending": true,
+     "isUnique": false,
+     "description": ""
+    }
+   ],
+   "subtypes": [],
+   "relationships": [],
+   "canModifyLayer": true,
+   "canScaleSymbols": false,
+   "hasLabels": true,
+   "capabilities": "Map,Query,Data",
+   "maxRecordCount": 2000,
+   "maxSelectionCount": 2000,
+   "supportsStatistics": true,
+   "supportsExceedsLimitStatistics": true,
+   "supportsAdvancedQueries": true,
+   "supportedQueryFormats": "JSON, geoJSON, PBF",
+   "isDataVersioned": false,
+   "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+   "useStandardizedQueries": true,
+   "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+   ],
+   "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+   },
+   "supportsDatumTransformation": true,
+   "dateFieldsTimeReference": null,
+   "preferredTimeReference": null,
+   "datesInUnknownTimezone": false,
+   "hasGeometryProperties": true,
+   "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE_Area",
+    "shapeLengthFieldName": "SHAPE_Length",
+    "units": "esriDecimalDegrees",
+    "mapUnits": {"uwkid": 9102}
+   },
+   "hasMetadata": true,
+   "isDataArchived": false,
+   "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+   },
+   "supportsCoordinatesQuantization": true,
+   "supportsDynamicLegends": true
+  },
+  {
+   "currentVersion": 11.5,
+   "cimVersion": "3.5.0",
+   "id": 1,
+   "name": "Municipalité régionale de comté",
+   "type": "Feature Layer",
+   "description": "- Municipalité régionale de comté (MRC) : Territoire regroupant des municipalités et, dans certains cas des territoires non organisés, sur lequel s'exerce une autorité fixée par une loi d'application générale. | \n\n- Municipalité régionale de comté (incluant les territoires autochtones) : Territoire regroupant des municipalités et, dans certains cas, des territoires non organisés, sur lequel s'exerce une autorité fixée par une loi d'application générale. Le territoire intègre également dans son périmètre un ou plusieurs territoires autochtones qui ne sont pas juridiquement inclus dans la MRC. | \n\n- Municipalité régionale de comté géographique : Territoire regroupant des municipalités, des territoires non organisés et des territoires autochtones, non érigé en MRC comme prévu dans la Loi sur l\u2019organisation territoriale municipale. La version géographique des MRC est un découpage territorial défini par l\u2019Institut de la statistique du Québec à des fins géostatistiques, qui permet d\u2019obtenir une couverture exhaustive du territoire québécois.",
+   "geometryType": "esriGeometryPolygon",
+   "sourceSpatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269,
+    "xyTolerance": 8.983152841195213E-9,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -399.9999999999999,
+    "falseY": -399.9999999999999,
+    "xyUnits": 1.0000000000000001E9,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 1.4892314192838538E8,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "copyrightText": "Ministère de l'Énergie et des Ressources naturelles",
+   "parentLayer": null,
+   "subLayers": [],
+   "minScale": 0,
+   "maxScale": 0,
+   "referenceScale": 0.0,
+   "drawingInfo": {
+    "renderer": {
+     "type": "simple",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "width": 2.5
+      }
+     }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": [
+     {
+      "labelExpression": "[MRS_NM_MRC]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "allowOverlapOfFeatureInterior": "exclude",
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 600001,
+      "minScale": 0,
+      "name": "Provinciale",
+      "priority": 5,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        181,
+        60,
+        0,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 8.5,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     },
+     {
+      "labelExpression": "[MRS_NM_MRC]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "allowOverlapOfFeatureInterior": "exclude",
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1,
+      "minScale": 600000,
+      "name": "Régionale",
+      "priority": 6,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        181,
+        60,
+        0,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 11,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     }
+    ]
+   },
+   "defaultVisibility": true,
+   "extent": {
+    "xmin": -8879435.28025146,
+    "ymin": 5620161.353330964,
+    "xmax": -6337967.049041623,
+    "ymax": 8998594.895117966,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857,
+     "xyTolerance": 0.001,
+     "zTolerance": 0.001,
+     "mTolerance": 0.001,
+     "falseX": -20037700,
+     "falseY": -30241100,
+     "xyUnits": 1.4892314192838538E8,
+     "falseZ": -100000,
+     "zUnits": 10000,
+     "falseM": -100000,
+     "mUnits": 10000
+    }
+   },
+   "hasAttachments": false,
+   "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+   "displayField": "MRS_CO_MRC",
+   "typeIdField": null,
+   "subtypeFieldName": null,
+   "subtypeField": null,
+   "defaultSubtypeCode": null,
+   "fields": [
+    {
+     "name": "MRS_CO_MRC",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_MRC",
+     "length": 3,
+     "domain": null
+    },
+    {
+     "name": "MRS_NO_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Indicatif",
+     "length": 14,
+     "domain": null
+    },
+    {
+     "name": "MRS_DE_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Description",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MRS_NM_MRC",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_MRC",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MRS_CO_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_région",
+     "length": 2,
+     "domain": null
+    },
+    {
+     "name": "MRS_NM_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_région",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MRS_CO_VER",
+     "type": "esriFieldTypeString",
+     "alias": "Version",
+     "length": 8,
+     "domain": null
+    },
+    {
+     "name": "MRS_VA_SUP",
+     "type": "esriFieldTypeDouble",
+     "alias": "Superficie_km2",
+     "domain": null
+    },
+    {
+     "name": "OBJECTID",
+     "type": "esriFieldTypeOID",
+     "alias": "Numéro_séquence",
+     "domain": null
+    },
+    {
+     "name": "SHAPE",
+     "type": "esriFieldTypeGeometry",
+     "alias": "Géométrie",
+     "domain": null
+    },
+    {
+     "name": "MRS_VA_PER",
+     "type": "esriFieldTypeInteger",
+     "alias": "MRS_VA_PER",
+     "domain": null
+    }
+   ],
+   "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Géométrie"
+   },
+   "indexes": [
+    {
+     "name": "FDO_OBJECTID",
+     "fields": "OBJECTID",
+     "isAscending": true,
+     "isUnique": true,
+     "description": ""
+    },
+    {
+     "name": "SHAPE_INDEX",
+     "fields": "SHAPE",
+     "isAscending": true,
+     "isUnique": false,
+     "description": ""
+    }
+   ],
+   "subtypes": [],
+   "relationships": [],
+   "canModifyLayer": true,
+   "canScaleSymbols": false,
+   "hasLabels": true,
+   "capabilities": "Map,Query,Data",
+   "maxRecordCount": 2000,
+   "maxSelectionCount": 2000,
+   "supportsStatistics": true,
+   "supportsExceedsLimitStatistics": true,
+   "supportsAdvancedQueries": true,
+   "supportedQueryFormats": "JSON, geoJSON, PBF",
+   "isDataVersioned": false,
+   "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+   "useStandardizedQueries": true,
+   "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+   ],
+   "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+   },
+   "supportsDatumTransformation": true,
+   "dateFieldsTimeReference": null,
+   "preferredTimeReference": null,
+   "datesInUnknownTimezone": false,
+   "hasGeometryProperties": true,
+   "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE_Area",
+    "shapeLengthFieldName": "SHAPE_Length",
+    "units": "esriDecimalDegrees",
+    "mapUnits": {"uwkid": 9102}
+   },
+   "hasMetadata": true,
+   "isDataArchived": false,
+   "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+   },
+   "supportsCoordinatesQuantization": true,
+   "supportsDynamicLegends": true
+  },
+  {
+   "currentVersion": 11.5,
+   "cimVersion": "3.5.0",
+   "id": 2,
+   "name": "Municipalité",
+   "type": "Feature Layer",
+   "description": "Territoire sur lequel s'exerce un gouvernement local conformément aux lois municipales.",
+   "geometryType": "esriGeometryPolygon",
+   "sourceSpatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269,
+    "xyTolerance": 8.983152841195213E-9,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -399.9999999999999,
+    "falseY": -399.9999999999999,
+    "xyUnits": 1.0000000000000001E9,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 1.4892314192838538E8,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "copyrightText": "Ministère de l'Énergie et des Ressources naturelles",
+   "parentLayer": null,
+   "subLayers": [],
+   "minScale": 0,
+   "maxScale": 0,
+   "referenceScale": 0.0,
+   "drawingInfo": {
+    "renderer": {
+     "type": "simple",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        145,
+        90,
+        35,
+        255
+       ],
+       "width": 3
+      }
+     }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": [
+     {
+      "labelExpression": "[MUS_NM_MUN]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 100001,
+      "minScale": 0,
+      "name": "Provinciale",
+      "priority": 3,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        176,
+        120,
+        0,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 8.5,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     },
+     {
+      "labelExpression": "[MUS_NM_MUN]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1,
+      "minScale": 100000,
+      "name": "Régionale",
+      "priority": 4,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        176,
+        120,
+        0,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 11,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     }
+    ]
+   },
+   "defaultVisibility": true,
+   "extent": {
+    "xmin": -8879435.28025146,
+    "ymin": 5620161.353330964,
+    "xmax": -6337967.049041623,
+    "ymax": 8998594.895117966,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857,
+     "xyTolerance": 0.001,
+     "zTolerance": 0.001,
+     "mTolerance": 0.001,
+     "falseX": -20037700,
+     "falseY": -30241100,
+     "xyUnits": 1.4892314192838538E8,
+     "falseZ": -100000,
+     "zUnits": 10000,
+     "falseM": -100000,
+     "mUnits": 10000
+    }
+   },
+   "hasAttachments": false,
+   "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+   "displayField": "MUS_CO_GEO",
+   "typeIdField": null,
+   "subtypeFieldName": null,
+   "subtypeField": null,
+   "defaultSubtypeCode": null,
+   "fields": [
+    {
+     "name": "MUS_CO_GEO",
+     "type": "esriFieldTypeString",
+     "alias": "Code_géographique",
+     "length": 5,
+     "domain": null
+    },
+    {
+     "name": "MUS_DE_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Description",
+     "length": 40,
+     "domain": null
+    },
+    {
+     "name": "MUS_CO_DES",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_désignation",
+     "length": 2,
+     "domain": null
+    },
+    {
+     "name": "MUS_NM_MUN",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_municipalité",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MUS_CO_MRC",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_MRC",
+     "length": 3,
+     "domain": null
+    },
+    {
+     "name": "MUS_NM_MRC",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_MRC",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MUS_CO_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_région",
+     "length": 2,
+     "domain": null
+    },
+    {
+     "name": "MUS_NM_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_région",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MUS_NM_AGG",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_agglomération",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MUS_NM_COM",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_communauté_métropolitaine",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "MUS_CO_VER",
+     "type": "esriFieldTypeString",
+     "alias": "Version",
+     "length": 8,
+     "domain": null
+    },
+    {
+     "name": "MUS_VA_SUP",
+     "type": "esriFieldTypeInteger",
+     "alias": "Superficie_km2",
+     "domain": null
+    },
+    {
+     "name": "SITE_WEB",
+     "type": "esriFieldTypeString",
+     "alias": "Site_Web",
+     "length": 255,
+     "domain": null
+    },
+    {
+     "name": "COURRIEL",
+     "type": "esriFieldTypeString",
+     "alias": "Courriel",
+     "length": 255,
+     "domain": null
+    },
+    {
+     "name": "OBJECTID",
+     "type": "esriFieldTypeOID",
+     "alias": "Numéro_séquence",
+     "domain": null
+    },
+    {
+     "name": "SHAPE",
+     "type": "esriFieldTypeGeometry",
+     "alias": "Géométrie",
+     "domain": null
+    },
+    {
+     "name": "MUS_NM_NMC",
+     "type": "esriFieldTypeString",
+     "alias": "MUS_NM_NMC",
+     "length": 150,
+     "domain": null
+    },
+    {
+     "name": "MUS_CO_COM",
+     "type": "esriFieldTypeString",
+     "alias": "MUS_CO_COM",
+     "length": 3,
+     "domain": null
+    },
+    {
+     "name": "MUS_VA_PER",
+     "type": "esriFieldTypeInteger",
+     "alias": "MUS_VA_PER",
+     "domain": null
+    },
+    {
+     "name": "TELEPHONE",
+     "type": "esriFieldTypeString",
+     "alias": "TELEPHONE",
+     "length": 12,
+     "domain": null
+    }
+   ],
+   "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Géométrie"
+   },
+   "indexes": [
+    {
+     "name": "FDO_OBJECTID",
+     "fields": "OBJECTID",
+     "isAscending": true,
+     "isUnique": true,
+     "description": ""
+    },
+    {
+     "name": "SHAPE_INDEX",
+     "fields": "SHAPE",
+     "isAscending": true,
+     "isUnique": false,
+     "description": ""
+    }
+   ],
+   "subtypes": [],
+   "relationships": [],
+   "canModifyLayer": true,
+   "canScaleSymbols": false,
+   "hasLabels": true,
+   "capabilities": "Map,Query,Data",
+   "maxRecordCount": 2000,
+   "maxSelectionCount": 2000,
+   "supportsStatistics": true,
+   "supportsExceedsLimitStatistics": true,
+   "supportsAdvancedQueries": true,
+   "supportedQueryFormats": "JSON, geoJSON, PBF",
+   "isDataVersioned": false,
+   "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+   "useStandardizedQueries": true,
+   "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+   ],
+   "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+   },
+   "supportsDatumTransformation": true,
+   "dateFieldsTimeReference": null,
+   "preferredTimeReference": null,
+   "datesInUnknownTimezone": false,
+   "hasGeometryProperties": true,
+   "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE_Area",
+    "shapeLengthFieldName": "SHAPE_Length",
+    "units": "esriDecimalDegrees",
+    "mapUnits": {"uwkid": 9102}
+   },
+   "hasMetadata": true,
+   "isDataArchived": false,
+   "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+   },
+   "supportsCoordinatesQuantization": true,
+   "supportsDynamicLegends": true
+  },
+  {
+   "currentVersion": 11.5,
+   "cimVersion": "3.5.0",
+   "id": 3,
+   "name": "Arrondissement",
+   "type": "Feature Layer",
+   "description": "Subdivision d\u2019un territoire municipal créée pour préserver les particularités locales et assurer la gestion des services de proximité.",
+   "geometryType": "esriGeometryPolygon",
+   "sourceSpatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269,
+    "xyTolerance": 8.983152841195213E-9,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -399.9999999999999,
+    "falseY": -399.9999999999999,
+    "xyUnits": 1.0000000000000001E9,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 1.4892314192838538E8,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "copyrightText": "Ministère de l'Énergie et des Ressources naturelles",
+   "parentLayer": null,
+   "subLayers": [],
+   "minScale": 0,
+   "maxScale": 0,
+   "referenceScale": 0.0,
+   "drawingInfo": {
+    "renderer": {
+     "type": "simple",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "width": 1.5
+      }
+     }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": [
+     {
+      "labelExpression": "[ARS_NM_ARR]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 100001,
+      "minScale": 0,
+      "name": "Provinciale",
+      "priority": 11,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 8.5,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     },
+     {
+      "labelExpression": "[ARS_NM_ARR]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1,
+      "minScale": 100000,
+      "name": "Régionale",
+      "priority": 12,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 11,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     }
+    ]
+   },
+   "defaultVisibility": true,
+   "extent": {
+    "xmin": -8327451.68110118,
+    "ymin": 5668861.248904833,
+    "xmax": -7565462.638500266,
+    "ymax": 6221592.690738773,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857,
+     "xyTolerance": 0.001,
+     "zTolerance": 0.001,
+     "mTolerance": 0.001,
+     "falseX": -20037700,
+     "falseY": -30241100,
+     "xyUnits": 1.4892314192838538E8,
+     "falseZ": -100000,
+     "zUnits": 10000,
+     "falseM": -100000,
+     "mUnits": 10000
+    }
+   },
+   "hasAttachments": false,
+   "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+   "displayField": "ARS_CO_ARR",
+   "typeIdField": null,
+   "subtypeFieldName": null,
+   "subtypeField": null,
+   "defaultSubtypeCode": null,
+   "fields": [
+    {
+     "name": "ARS_CO_ARR",
+     "type": "esriFieldTypeString",
+     "alias": "Code_arrondissement",
+     "length": 5,
+     "domain": null
+    },
+    {
+     "name": "ARS_DE_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Description",
+     "length": 40,
+     "domain": null
+    },
+    {
+     "name": "ARS_NM_ARR",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_arrondissement",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "ARS_NM_MUN",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_de_municipalité",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "ARS_CO_VER",
+     "type": "esriFieldTypeString",
+     "alias": "Version",
+     "length": 8,
+     "domain": null
+    },
+    {
+     "name": "ARS_VA_SUP",
+     "type": "esriFieldTypeDouble",
+     "alias": "Superficie_km2",
+     "domain": null
+    },
+    {
+     "name": "COURRIEL",
+     "type": "esriFieldTypeString",
+     "alias": "Courriel",
+     "length": 255,
+     "domain": null
+    },
+    {
+     "name": "OBJECTID",
+     "type": "esriFieldTypeOID",
+     "alias": "Numéro_séquence",
+     "domain": null
+    },
+    {
+     "name": "SHAPE",
+     "type": "esriFieldTypeGeometry",
+     "alias": "Géométrie",
+     "domain": null
+    },
+    {
+     "name": "ARS_VA_PER",
+     "type": "esriFieldTypeInteger",
+     "alias": "ARS_VA_PER",
+     "domain": null
+    },
+    {
+     "name": "TELEPHONE",
+     "type": "esriFieldTypeString",
+     "alias": "TELEPHONE",
+     "length": 12,
+     "domain": null
+    }
+   ],
+   "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Géométrie"
+   },
+   "indexes": [
+    {
+     "name": "FDO_OBJECTID",
+     "fields": "OBJECTID",
+     "isAscending": true,
+     "isUnique": true,
+     "description": ""
+    },
+    {
+     "name": "SHAPE_INDEX",
+     "fields": "SHAPE",
+     "isAscending": true,
+     "isUnique": false,
+     "description": ""
+    }
+   ],
+   "subtypes": [],
+   "relationships": [],
+   "canModifyLayer": true,
+   "canScaleSymbols": false,
+   "hasLabels": true,
+   "capabilities": "Map,Query,Data",
+   "maxRecordCount": 2000,
+   "maxSelectionCount": 2000,
+   "supportsStatistics": true,
+   "supportsExceedsLimitStatistics": true,
+   "supportsAdvancedQueries": true,
+   "supportedQueryFormats": "JSON, geoJSON, PBF",
+   "isDataVersioned": false,
+   "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+   "useStandardizedQueries": true,
+   "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+   ],
+   "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+   },
+   "supportsDatumTransformation": true,
+   "dateFieldsTimeReference": null,
+   "preferredTimeReference": null,
+   "datesInUnknownTimezone": false,
+   "hasGeometryProperties": true,
+   "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE_Area",
+    "shapeLengthFieldName": "SHAPE_Length",
+    "units": "esriDecimalDegrees",
+    "mapUnits": {"uwkid": 9102}
+   },
+   "hasMetadata": true,
+   "isDataArchived": false,
+   "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+   },
+   "supportsCoordinatesQuantization": true,
+   "supportsDynamicLegends": true
+  },
+  {
+   "currentVersion": 11.5,
+   "cimVersion": "3.5.0",
+   "id": 4,
+   "name": "Communauté métropolitaine",
+   "type": "Feature Layer",
+   "description": "Territoire regroupant des municipalités sur lequel s\u2019exerce une autorité relative à l\u2019élaboration des schémas d\u2019aménagement et à la planification du développement économique, social, culturel et environnemental.",
+   "geometryType": "esriGeometryPolygon",
+   "sourceSpatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269,
+    "xyTolerance": 8.983152841195213E-9,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -399.9999999999999,
+    "falseY": -399.9999999999999,
+    "xyUnits": 1.0000000000000001E9,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 1.4892314192838538E8,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "copyrightText": "Ministère de l'Énergie et des Ressources naturelles",
+   "parentLayer": null,
+   "subLayers": [],
+   "minScale": 0,
+   "maxScale": 0,
+   "referenceScale": 0.0,
+   "drawingInfo": {
+    "renderer": {
+     "type": "simple",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        225,
+        225,
+        225,
+        255
+       ],
+       "width": 1.5
+      }
+     }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": [
+     {
+      "labelExpression": "[CMS_NM_COM]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 600001,
+      "minScale": 0,
+      "name": "Provinciale",
+      "priority": 9,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        78,
+        78,
+        78,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 8.5,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     },
+     {
+      "labelExpression": "[CMS_NM_COM]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1,
+      "minScale": 600000,
+      "name": "Régionale",
+      "priority": 10,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        78,
+        78,
+        78,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "left",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.33,
+       "font": {
+        "family": "Arial",
+        "size": 11,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     }
+    ]
+   },
+   "defaultVisibility": true,
+   "extent": {
+    "xmin": -8267432.017901476,
+    "ymin": 5657644.1248176275,
+    "xmax": -7866551.878193102,
+    "ymax": 5992307.838966627,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857,
+     "xyTolerance": 0.001,
+     "zTolerance": 0.001,
+     "mTolerance": 0.001,
+     "falseX": -20037700,
+     "falseY": -30241100,
+     "xyUnits": 1.4892314192838538E8,
+     "falseZ": -100000,
+     "zUnits": 10000,
+     "falseM": -100000,
+     "mUnits": 10000
+    }
+   },
+   "hasAttachments": false,
+   "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+   "displayField": "CMS_NO_IND",
+   "typeIdField": null,
+   "subtypeFieldName": null,
+   "subtypeField": null,
+   "defaultSubtypeCode": null,
+   "fields": [
+    {
+     "name": "CMS_DE_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Description",
+     "length": 40,
+     "domain": null
+    },
+    {
+     "name": "CMS_NM_COM",
+     "type": "esriFieldTypeString",
+     "alias": "Nom",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "CMS_CO_VER",
+     "type": "esriFieldTypeString",
+     "alias": "Version",
+     "length": 8,
+     "domain": null
+    },
+    {
+     "name": "CMS_VA_SUP",
+     "type": "esriFieldTypeDouble",
+     "alias": "Superficie_km2",
+     "domain": null
+    },
+    {
+     "name": "OBJECTID",
+     "type": "esriFieldTypeOID",
+     "alias": "Numéro_séquence",
+     "domain": null
+    },
+    {
+     "name": "SHAPE",
+     "type": "esriFieldTypeGeometry",
+     "alias": "Géométrie",
+     "domain": null
+    },
+    {
+     "name": "CMS_VA_PER",
+     "type": "esriFieldTypeInteger",
+     "alias": "CMS_VA_PER",
+     "domain": null
+    }
+   ],
+   "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Géométrie"
+   },
+   "indexes": [
+    {
+     "name": "FDO_OBJECTID",
+     "fields": "OBJECTID",
+     "isAscending": true,
+     "isUnique": true,
+     "description": ""
+    },
+    {
+     "name": "SHAPE_INDEX",
+     "fields": "SHAPE",
+     "isAscending": true,
+     "isUnique": false,
+     "description": ""
+    }
+   ],
+   "subtypes": [],
+   "relationships": [],
+   "canModifyLayer": true,
+   "canScaleSymbols": false,
+   "hasLabels": true,
+   "capabilities": "Map,Query,Data",
+   "maxRecordCount": 2000,
+   "maxSelectionCount": 2000,
+   "supportsStatistics": true,
+   "supportsExceedsLimitStatistics": true,
+   "supportsAdvancedQueries": true,
+   "supportedQueryFormats": "JSON, geoJSON, PBF",
+   "isDataVersioned": false,
+   "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+   "useStandardizedQueries": true,
+   "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+   ],
+   "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+   },
+   "supportsDatumTransformation": true,
+   "dateFieldsTimeReference": null,
+   "preferredTimeReference": null,
+   "datesInUnknownTimezone": false,
+   "hasGeometryProperties": true,
+   "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE_Area",
+    "shapeLengthFieldName": "SHAPE_Length",
+    "units": "esriDecimalDegrees",
+    "mapUnits": {"uwkid": 9102}
+   },
+   "hasMetadata": true,
+   "isDataArchived": false,
+   "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+   },
+   "supportsCoordinatesQuantization": true,
+   "supportsDynamicLegends": true
+  },
+  {
+   "currentVersion": 11.5,
+   "cimVersion": "3.5.0",
+   "id": 5,
+   "name": "Agglomération",
+   "type": "Feature Layer",
+   "description": "Une agglomération est un territoire comprenant celui d\u2019un certain nombre de municipalités liées, parmi lesquelles se trouve une municipalité centrale. Seule la municipalité centrale peut agir à l\u2019égard des compétences d\u2019agglomération, qui sont des compétences d\u2019intérêt commun. À cette fin, elle a compétence, non seulement sur son propre territoire, mais aussi sur celui de toute autre municipalité liée.",
+   "geometryType": "esriGeometryPolygon",
+   "sourceSpatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269,
+    "xyTolerance": 8.983152841195213E-9,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -399.9999999999999,
+    "falseY": -399.9999999999999,
+    "xyUnits": 1.0000000000000001E9,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 1.4892314192838538E8,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+   },
+   "copyrightText": "Ministère de l'Énergie et des Ressources naturelles",
+   "parentLayer": null,
+   "subLayers": [],
+   "minScale": 0,
+   "maxScale": 0,
+   "referenceScale": 0.0,
+   "drawingInfo": {
+    "renderer": {
+     "type": "simple",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        223,
+        115,
+        255,
+        255
+       ],
+       "width": 1.5
+      }
+     }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": [
+     {
+      "labelExpression": "[AGS_NM_AGG]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 100001,
+      "minScale": 0,
+      "name": "Provinciale",
+      "priority": 1,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        223,
+        115,
+        255,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "center",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.5,
+       "font": {
+        "family": "Arial",
+        "size": 8.5,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     },
+     {
+      "labelExpression": "[AGS_NM_AGG]",
+      "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+      "removeDuplicates": "all",
+      "removeDuplicatesDistance": 0,
+      "multiPart": "labelLargest",
+      "deconflictionStrategy": "dynamic",
+      "repeatLabel": false,
+      "allowOverrun": false,
+      "stackLabel": false,
+      "useCodedValues": true,
+      "maxScale": 1,
+      "minScale": 100000,
+      "name": "Régionale",
+      "priority": 2,
+      "symbol": {
+       "type": "esriTS",
+       "color": [
+        223,
+        115,
+        255,
+        255
+       ],
+       "backgroundColor": null,
+       "borderLineColor": null,
+       "borderLineSize": null,
+       "verticalAlignment": "bottom",
+       "horizontalAlignment": "center",
+       "rightToLeft": false,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "kerning": true,
+       "haloColor": [
+        250,
+        250,
+        250,
+        255
+       ],
+       "haloSize": 1.5,
+       "font": {
+        "family": "Arial",
+        "size": 11,
+        "style": "normal",
+        "weight": "bold",
+        "decoration": "none"
+       }
+      }
+     }
+    ]
+   },
+   "defaultVisibility": true,
+   "extent": {
+    "xmin": -8432622.141484251,
+    "ymin": 5669683.148084335,
+    "xmax": -6724116.952123812,
+    "ymax": 6275126.543613161,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857,
+     "xyTolerance": 0.001,
+     "zTolerance": 0.001,
+     "mTolerance": 0.001,
+     "falseX": -20037700,
+     "falseY": -30241100,
+     "xyUnits": 1.4892314192838538E8,
+     "falseZ": -100000,
+     "zUnits": 10000,
+     "falseM": -100000,
+     "mUnits": 10000
+    }
+   },
+   "hasAttachments": false,
+   "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+   "displayField": "AGS_CO_AGG",
+   "typeIdField": null,
+   "subtypeFieldName": null,
+   "subtypeField": null,
+   "defaultSubtypeCode": null,
+   "fields": [
+    {
+     "name": "AGS_CO_AGG",
+     "type": "esriFieldTypeString",
+     "alias": "Code_agglomération",
+     "length": 5,
+     "domain": null
+    },
+    {
+     "name": "AGS_DE_IND",
+     "type": "esriFieldTypeString",
+     "alias": "Description",
+     "length": 40,
+     "domain": null
+    },
+    {
+     "name": "AGS_NM_AGG",
+     "type": "esriFieldTypeString",
+     "alias": "Nom_agglomération",
+     "length": 64,
+     "domain": null
+    },
+    {
+     "name": "AGS_CO_REG",
+     "type": "esriFieldTypeString",
+     "alias": "Code_de_région",
+     "length": 2,
+     "domain": null
+    },
+    {
+     "name": "AGS_CO_VER",
+     "type": "esriFieldTypeString",
+     "alias": "Version",
+     "length": 8,
+     "domain": null
+    },
+    {
+     "name": "AGS_VA_SUP",
+     "type": "esriFieldTypeDouble",
+     "alias": "Superficie_km2",
+     "domain": null
+    },
+    {
+     "name": "OBJECTID",
+     "type": "esriFieldTypeOID",
+     "alias": "Numéro_séquence",
+     "domain": null
+    },
+    {
+     "name": "SHAPE",
+     "type": "esriFieldTypeGeometry",
+     "alias": "Géométrie",
+     "domain": null
+    },
+    {
+     "name": "AGS_VA_PER",
+     "type": "esriFieldTypeDouble",
+     "alias": "AGS_VA_PER",
+     "domain": null
+    }
+   ],
+   "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Géométrie"
+   },
+   "indexes": [
+    {
+     "name": "FDO_OBJECTID",
+     "fields": "OBJECTID",
+     "isAscending": true,
+     "isUnique": true,
+     "description": ""
+    },
+    {
+     "name": "SHAPE_INDEX",
+     "fields": "SHAPE",
+     "isAscending": true,
+     "isUnique": false,
+     "description": ""
+    }
+   ],
+   "subtypes": [],
+   "relationships": [],
+   "canModifyLayer": true,
+   "canScaleSymbols": false,
+   "hasLabels": true,
+   "capabilities": "Map,Query,Data",
+   "maxRecordCount": 2000,
+   "maxSelectionCount": 2000,
+   "supportsStatistics": true,
+   "supportsExceedsLimitStatistics": true,
+   "supportsAdvancedQueries": true,
+   "supportedQueryFormats": "JSON, geoJSON, PBF",
+   "isDataVersioned": false,
+   "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+   "useStandardizedQueries": true,
+   "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+   ],
+   "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+   },
+   "supportsDatumTransformation": true,
+   "dateFieldsTimeReference": null,
+   "preferredTimeReference": null,
+   "datesInUnknownTimezone": false,
+   "hasGeometryProperties": true,
+   "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE_Area",
+    "shapeLengthFieldName": "SHAPE_Length",
+    "units": "esriDecimalDegrees",
+    "mapUnits": {"uwkid": 9102}
+   },
+   "hasMetadata": true,
+   "isDataArchived": false,
+   "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+   },
+   "supportsCoordinatesQuantization": true,
+   "supportsDynamicLegends": true
+  }
+ ],
+ "tables": []
+}
