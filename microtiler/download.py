@@ -160,6 +160,8 @@ def main():
     logging.basicConfig(level=logging.INFO)
     if not args.muni and not args.mrc and not args.cmm:
         parser.error("Au moins une municipalité, MRC, ou CMM doit être spécifiée")
+    if not args.osm and not args.geojson:
+        parser.error("Au moins une de --osm ou --geojson doit être spécifiée")
     urls = collect_endpoints(munis=args.muni, mrcs=args.mrc, cmms=args.cmm)
     if not urls:
         parser.error("Aucune municipalité a été reconnue dans les arguments")

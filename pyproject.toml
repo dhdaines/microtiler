@@ -1,3 +1,7 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
 name = "microtiler"
 version = "0.1.0"
@@ -5,14 +9,16 @@ description = "World's Smallest Tile Server"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "esridump>=1.13.0",
     "unidecode>=1.4.0",
 ]
 
-[project.entry-points]
-microtiler-download = "microtiler/download:main"
+[project.scripts]
+microtiler-download = "microtiler.download:main"
 
 [dependency-groups]
 dev = [
     "python-lsp-black>=2.0.0",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["microtiler"]
