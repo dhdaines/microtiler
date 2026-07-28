@@ -7,7 +7,7 @@ application that covers a small defined territory.
 
 For example, [ZONALDA](https://dhdaines.github.io/zonalda) is intended
 to provide zoning information for a single municipality.  So you don't
-even need a lot of tiles, so it makes sense to just serve them
+even need a lot of tiles, and it makes sense to just serve them
 statically like [OpenFreeMap](https://openfreemap.org/quick_start/)
 does, except directly from your application/reverse proxy/whatever.
 
