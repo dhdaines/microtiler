@@ -28,25 +28,28 @@ the map, or more precisely by obtaining the actual city limits from
 [Données Québec]().  For your convenience, there's now a script here
 which will just do this for you:
 
-    python microtiler/download.py --muni Sainte-Adèle
+    python microtiler/download.py --muni Sainte-Adèle -o data.osm.pbf
 
 You can also get multiple municipalities:
 
-    python microtiler/download.py --muni Sainte-Adèle Piedmont --Prévost
+    python microtiler/download.py --muni Sainte-Adèle Piedmont --Prévost -o data.osm.pbf
 
 Or MRCs:
 
-    python microtiler/download.py --mrc "Pays-d'en-Haut" --mrc "Rivière-du-Nord"
+    python microtiler/download.py --mrc "Pays-d'en-Haut" --mrc "Rivière-du-Nord" -o data.osm.pbf
 
 Or CMMs:
 
-    python municipal_polygons --cmm Montréal
+    python municipal_polygons --cmm Montréal -o data.osm.pbf
 
 Or any combination of the above.  You can either specify them by name
 (this is a partial string match, so if you pass `--muni Sainte-Agathe`
 you will get both Sainte-Agathe-des-Monts and
 Sainte-Agathe-de-Lotbinière).  It also does accent folding so you
 could type "Prévost" or "Prevost".
+
+You could also output a GeoJSON file with the `MultiPolygon` geometry
+used in the download using the `-g` option.
 
 If you want to know how this works, or how to do it manually, ~ask
 Mike from Rona~ read on!
