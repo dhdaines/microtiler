@@ -9,6 +9,7 @@ description = "World's Smallest Tile Server"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "esridump>=1.13.0",
     "unidecode>=1.4.0",
 ]
 
