@@ -27,6 +27,18 @@ Laurentides, et les visualiser dans votre navigateur:
     python microtiler/serve.py mrc-lau-tiles > serve.log 2>&1 &
     open http://localhost:8000/
 
+Pour les utiliser directement dans QGIS, nul besoin de partir un
+serveur, simplement ajouter l'argument `--local`:
+
+    python microtiler/download_qc.py --mrc Laurentides -o mrc-lau.osm.pbf
+    python microtiler/convert.py --local mrc-lau.osm.pbf mrc-lau-tiles
+
+Ceci vous retournera un URL du genre
+`file:///home/user/tiles/mrc-lau-tiles/style.json` que vous pourrez
+utiliser pour créer une connection de tuiles vectorielles, par exemple:
+
+![QGIS Connection Vectorielle](./docs/qgis.png)
+
 ## Eating the world, one tile at a time
 
 Say you want to serve tiles for the town of Sainte-Adèle ... and only

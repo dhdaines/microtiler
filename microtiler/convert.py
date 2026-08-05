@@ -140,9 +140,17 @@ def main():
         default="http://localhost:8000",
         help="Base URL from which tiles are to be served",
     )
+    parser.add_argument(
+        "-l",
+        "--local",
+        action="store_true",
+        help="Use a file:/// url to configure tiles for local use",
+    )
     parser.add_argument("osm", help="OSM file to convert to tiles", type=Path)
     parser.add_argument("tiles", help="Output directory for tiles", type=Path)
     args = parser.parse_args()
+    if args.local:
+        args.base_url = f"file://{args.tiles.absolute()}"
     logging.basicConfig(level=logging.INFO)
     (args.download_dir / "data" / "sources").mkdir(exist_ok=True, parents=True)
     ptpath = args.download_dir / "planetiler.jar"
@@ -150,6 +158,7 @@ def main():
     run_planetiler(args.download_dir, args.osm, args.tiles, args.force)
     tilejson = convert_metadata(args.tiles, args.base_url)
     add_style(args.tiles, tilejson, args.base_url)
+    print(f"Access tiles via {args.base_url}/style.json")
 
 
 if __name__ == "__main__":
