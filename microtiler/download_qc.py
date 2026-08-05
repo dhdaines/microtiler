@@ -183,6 +183,7 @@ def main():
 
 def download_osm(jobid: str, osmpath: Path, timeout: int = 600) -> None:
     """Attendre puis télécharger le fichier OSM."""
+    time.sleep(0.1)
     while timeout > 0:
         url = f"https://slice.openstreetmap.us/api/{jobid}"
         LOG.info("Vérification d'état de traitement: %s", url)
