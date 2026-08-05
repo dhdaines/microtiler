@@ -20,6 +20,10 @@ def main():
     args = parser.parse_args()
 
     metadata = json.loads(args.metadata.read_text())
+    if "vector_layers" not in metadata and "json" in metadata:
+        # WTF, Planetiler
+        data = json.loads(metadata["json"])
+        metadata.update(data)
     converted_bounds = [float(x.strip()) for x in metadata["bounds"].split(",")]
     converted_center = [float(x.strip()) for x in metadata["center"].split(",")]
     tilejson = {
