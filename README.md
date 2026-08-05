@@ -5,7 +5,7 @@ instructions and scripts (soon to be a tiny CLI tool) for making
 vector tiles that you can serve as static content in a geospatial
 application that covers a small defined territory.
 
-For example, [ZONALDA](https://dhdaines.github.io/zonalda) is intended
+For example, [ZONALDA](https://zonalda.ecolingui.ca) is intended
 to provide zoning information for a single municipality.  So you don't
 even need a lot of tiles, and it makes sense to just serve them
 statically like [OpenFreeMap](https://openfreemap.org/quick_start/)
@@ -74,10 +74,56 @@ could type "Prévost" or "Prevost".
 You could also output a GeoJSON file with the `MultiPolygon` geometry
 used in the download using the `-g` option.
 
+## Layin' Tile
+
+Now that you have some data, it's time to make some tiles!  Microtiler
+uses [Planetiler](https://github.com/onthegomap/planetiler) to do this
+as it's relatively fast and self-contained.  You just need... Java
+(vade retro), so go ahead and install that:
+
+    sudo apt install default-jre-headless
+    
+And then use this helpful script to automate everything for you (or you
+can read below to find out what it does):
+
+    python microtiler/convert.py data.osm.pbf tiles
+
+This will make a directory of tiles, in `tiles`.  You can now also
+view these tiles by serving them to yourself:
+
+    python microtiler/serve.py tiles
+
+And navigating to http://localhost:8000/
+
+## Deployment with nginx
+
+The server script does a little bit of fancy stuff so that MapLibre GL
+(which is annoyingly picky about its inputs and terrible at error
+reporting) understand the tiles we serve it.  You can reproduce this
+when using `nginx` as either a static server or reverse proxy:
+
+    location ~ \.pbf$ {
+             add_header Content-Type application/x-protobuf;
+             add_header Content-Encoding gzip;
+    }
+
+Likely you will also have to do some monkeying around with CORS
+headers, and I still can't get Maputnik to work right (TODO!)
+
+## Stylin' Tiles
+
+While what this serves is called "tiles", unlike raster tiles, you
+can't actually just look at them with an image viewer.  In fact, they
+are utterly useless without a "style" which tells your mapping
+application how to render them.
+
+This uses a very basic style.  In the near future there will be some
+instructions for making or using a better one.
+
 If you want to know how this works, or how to do it manually, ~ask
 Mike from Rona~ read on!
 
-### DIY tiles
+# Various gory details
 
 Since downloading the entire Shapefile and digging around with QGIS is
 a bit slow, if you know the "Code Géographique" for the city (hint:
@@ -105,33 +151,9 @@ Now get the resulting `.osm.pbf` file:
 
     curl https://slice.openstreetmap.us/files/$(cat 77022.jobid).osm.pbf -o 77022.osm.pbf
 
-## Layin' Tile
-
-It's time to make some tiles!  We will use
-[Planetiler](https://github.com/onthegomap/planetiler) to do this as
-it's relatively fast and self-contained.  You just need... Java (vade
-retro), so go ahead and install that:
-
-    sudo apt install default-jre-headless
-    
-Now, there is a helpful script to automate all this for you (or you
-can read below to find out what it does):
-
-    python microtiler/convert.py data.osm.pbf tiles
-
-This will make a directory of tiles, in `tiles`.  You can now also
-view these tiles by serving them to yourself:
-
-    python microtiler/serve.py tiles
-
-And navigating to http://localhost:8000/
-
-This uses a very basic style.  In the near future there will be some
-instructions for making or using a better one.
-
 ### DIY tiles, part 2
 
-Download the latest release of Planetiler:
+To make tiles manually, download the latest release of Planetiler:
 
     wget https://github.com/onthegomap/planetiler/releases/latest/download/planetiler.jar
 
@@ -142,16 +164,16 @@ Now you can just make some tiles with it:
 The first time you run this it will download some fairly large files
 (a bit less than a gigabyte) from some fairly slow servers, and put
 them in `data/sources`.  Now that `microtiler` has a real tool for
-nthis, it will try to put these in a centralized cache directory for
-you, but if you run Planetiler manually, make sure to hold onto these
-files (`lake_centerline.shp.zip`, `natural_earth_vector.sqlite.zip`,
-and `water-polygons-split-3857.zip`) to avoid excessive network
-traffic.
+nthis, it will try to put these in
+`$HOME/.local/share/microtiler/data/sources` for you, but if you run
+Planetiler manually, make sure to hold onto these files
+(`lake_centerline.shp.zip`, `natural_earth_vector.sqlite.zip`, and
+`water-polygons-split-3857.zip`) to avoid excessive network traffic.
 
-This creates the tiles in the directory `77022`, organized in a
-hierarchy of folders with the path `z/x/y.pbf`, where `z` is the zoom
-level and `x/y` is the tile index in some derivative of EPSG:3857
-coordinates.  There is also a `metadata.json` file here.
+The command above will creates the tile in the directory `77022`,
+organized in a hierarchy of folders with the path `z/x/y.pbf`, where
+`z` is the zoom level and `x/y` is the tile index in some derivative
+of EPSG:3857 coordinates.  There is also a `metadata.json` file here.
 
 You can also create them in MBTiles format by passing
 `--output=77022.mbtiles` instead, which is actually a SQLite database
@@ -210,7 +232,7 @@ HTML](https://github.com/mapbox/tilejson-spec/tree/master/3.0.0#34-attribution)
 with all the security issues that implies.
 
 Here's [a script](./microtiler/convert_metadata.py) that can do that
-for you (but it will soon be integrated into convert.py):
+for you (but you an also just use convert.py):
 
     python microtiler/convert_metadata.py --base-url http://localhost:8000 \
         77022/metadata.json 77022/tiles.json
@@ -234,26 +256,3 @@ class MyRequestHandler(SimpleHTTPRequestHandler):
             self.send_header("Content-Encoding", "gzip")
         super().end_headers()
 ```
-
-For your convenience, here's an extremely simple and
-[non-production-ready server](./microtiler/serve.py) that does exactly
-this:
-
-    python microtiler/serve.py --directory tiles
-
-## Stylin' Tiles
-
-While what this serves is called "tiles", unlike raster tiles, you
-can't actually just look at them with an image viewer.  In fact, they
-are utterly useless without a "style" which tells your mapping
-application how to render them.
-
-## Deployment with nginx
-
-It's relatively simple to reproduce the above special handling of
-tiles when using `nginx` as either a static server or reverse proxy:
-
-    location ~ \.pbf$ {
-             add_header Content-Type application/x-protobuf;
-             add_header Content-Encoding gzip;
-    }
