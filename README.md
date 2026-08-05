@@ -26,22 +26,22 @@ the Slice](https://slice.openstreetmap.us/#11.24/45.9564/-74.1461),
 either manually by drawing a rectangle or polygon around the town on
 the map, or more precisely by obtaining the actual city limits from
 [Données Québec]().  For your convenience, there's now [a
-script](./microtiler/download.py) here which will just do this for
+script](./microtiler/download_qc.py) here which will just do this for
 you:
 
-    python microtiler/download.py --muni Sainte-Adèle -o data.osm.pbf
+    python microtiler/download_qc.py --muni Sainte-Adèle -o data.osm.pbf
 
 You can also get multiple municipalities:
 
-    python microtiler/download.py --muni Sainte-Adèle Prévost -o data.osm.pbf
+    python microtiler/download_qc.py --muni Sainte-Adèle Prévost -o data.osm.pbf
 
 Or MRCs:
 
-    python microtiler/download.py --mrc "Pays-d'en-Haut" "Rivière-du-Nord" -o data.osm.pbf
+    python microtiler/download_qc.py --mrc "Pays-d'en-Haut" "Rivière-du-Nord" -o data.osm.pbf
 
 Or CMMs:
 
-    python microtiler/download.py --cmm Montréal -o data.osm.pbf
+    python microtiler/download_qc.py --cmm Montréal -o data.osm.pbf
 
 Or any combination of the above.  You can either specify them by name
 (this is a partial case-insensitive string match, so if you pass
