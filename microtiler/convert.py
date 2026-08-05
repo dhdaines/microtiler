@@ -147,7 +147,7 @@ def main():
     (args.download_dir / "data" / "sources").mkdir(exist_ok=True, parents=True)
     ptpath = args.download_dir / "planetiler.jar"
     download_file(args.planetiler_url, ptpath)
-    #run_planetiler(args.download_dir, args.osm, args.tiles, args.force)
+    run_planetiler(args.download_dir, args.osm, args.tiles, args.force)
     tilejson = convert_metadata(args.tiles, args.base_url)
     add_style(args.tiles, tilejson, args.base_url)
 
