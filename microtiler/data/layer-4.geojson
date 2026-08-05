@@ -1,4 +1,0 @@
-{"type":"FeatureCollection","features":[
-{"type": "Feature", "geometry": null, "properties": {"CMS_DE_IND": "Communaut\u00e9 m\u00e9tropolitaine", "CMS_NM_COM": "Communaut\u00e9 m\u00e9tropolitaine de Montr\u00e9al", "CMS_CO_VER": "V2026-07", "CMS_VA_SUP": 4422, "OBJECTID": 1, "CMS_VA_PER": 493378}},
-{"type": "Feature", "geometry": null, "properties": {"CMS_DE_IND": "Communaut\u00e9 m\u00e9tropolitaine", "CMS_NM_COM": "Communaut\u00e9 m\u00e9tropolitaine de Qu\u00e9bec", "CMS_CO_VER": "V2026-07", "CMS_VA_SUP": 3577, "OBJECTID": 2, "CMS_VA_PER": 393634}}
-]}

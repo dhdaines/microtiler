@@ -23,16 +23,18 @@ def main():
     parser.add_argument(
         "-p", "--port", type=int, help="Port to serve from", default=8000
     )
-    parser.add_argument('-d', '--directory', type=Path, help="Directory to serve from", default=".")
+    parser.add_argument(
+        "directory", type=Path, help="Directory to serve from"
+    )
 
     args = parser.parse_args()
 
     class MyServer(HTTPServer):
         def finish_request(self, request, client_address):
             """Override finish_request to pass directory to handler."""
-            self.RequestHandlerClass(request, client_address, self,
-                                     directory=args.directory)
-
+            self.RequestHandlerClass(
+                request, client_address, self, directory=args.directory
+            )
 
     with MyServer((args.host, args.port), MyRequestHandler) as httpd:
         print(f"serving at {args.host}:{args.port}")

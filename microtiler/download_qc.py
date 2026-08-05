@@ -246,7 +246,6 @@ def collect_polygons(geometries: list[dict]) -> dict:
 def collect_geometries(urls: list[str]) -> list[dict]:
     """Télécharger les FeatureCollection pour les identificateurs trouvés."""
     geos = []
-    cmmid = LAYERMAP["Communauté métropolitaine"]
     for url in urls:
         LOG.info("Téléchargement du GeoJSON de %s", url)
         with urlopen(url) as r:
@@ -285,28 +284,29 @@ def lossy_folding(accented: str) -> str:
 
 def collect_from(idx: int, names: list[str], *fields: str) -> list[str]:
     """Collecter les URLs de requête pour un endpoint spécifique."""
-    # Si la fonctionnalité SQL du serveur du MERN fonctionnait comme
-    # du monde on n'aurait pas à faire ceci.
+    if not names:
+        return []
+    # Télécharger la liste d'entités de cette couche (qui change
+    # souvent...).  Si la fonctionnalité SQL du serveur du MERN
+    # fonctionnait comme du monde on n'aurait pas à faire ceci.
+    coll = get_layer_collection(idx)
     fnames = [lossy_folding(n) for n in names]
     objids = set()
-    # TODO: Télécharger au besoin
-    with open(DATADIR / f"layer-{idx}.geojson") as infh:
-        coll = json.load(infh)
-        for f in coll["features"]:
-            objid = f["properties"]["OBJECTID"]
-            for field in fields:
-                val = f["properties"][field]
-                fval = lossy_folding(val)
-                for n, fn in zip(names, fnames):
-                    if fn in fval:
-                        LOG.info(
-                            "Correspondance de %s à %s=%s (OBJECTID=%d)",
-                            n,
-                            field,
-                            val,
-                            objid,
-                        )
-                        objids.add(objid)
+    for f in coll["features"]:
+        objid = f["properties"]["OBJECTID"]
+        for field in fields:
+            val = f["properties"][field]
+            fval = lossy_folding(val)
+            for n, fn in zip(names, fnames):
+                if fn in fval:
+                    LOG.info(
+                        "Correspondance de %s à %s=%s (OBJECTID=%d)",
+                        n,
+                        field,
+                        val,
+                        objid,
+                    )
+                    objids.add(objid)
     if objids:
         objidstr = ",".join(str(x) for x in objids)
         # NOTE: Just assuming this is all WGS-84 since it's GeoJSON
@@ -315,6 +315,14 @@ def collect_from(idx: int, names: list[str], *fields: str) -> list[str]:
             f"https://servicescarto.mern.gouv.qc.ca/pes/rest/services/Territoire/SDA_WMS/MapServer/{idx}/query?objectIds={objidstr}&f=geojson&outFields=OBJECTID"
         ]
     return []
+
+
+def get_layer_collection(idx: int) -> dict:
+    """Télécharger les metadonnées d'une couche du serveur MERN."""
+    url = f"https://servicescarto.mern.gouv.qc.ca/pes/rest/services/Territoire/SDA_WMS/MapServer/{idx}/query?outFields=*&returnGeometry=false&f=geojson"
+    LOG.info("Téléchargement des metadonnées GeoJSON de %s", url)
+    with urlopen(url) as r:
+        return json.loads(r.read())
 
 
 if __name__ == "__main__":

@@ -17,6 +17,16 @@ need tiles for large and/or arbitrary regions of the planet...
 ...which we've already established that you don't (otherwise, why are you
 here?)
 
+## Je suis impatient et francophone unilingue!
+
+Pour télécharger et convertir les tuiles vectorielles pour la MRC des
+Laurentides, et les visualiser dans votre navigateur:
+
+    python microtiler/download_qc.py --mrc Laurentides -o mrc-lau.osm.pbf
+    python microtiler/convert.py mrc-lau.osm.pbf mrc-lau-tiles
+    python microtiler/serve.py mrc-lau-tiles > serve.log 2>&1 &
+    open http://localhost:8000/
+
 ## Eating the world, one tile at a time
 
 Say you want to serve tiles for the town of Sainte-Adèle ... and only
@@ -91,35 +101,54 @@ it's relatively fast and self-contained.  You just need... Java (vade
 retro), so go ahead and install that:
 
     sudo apt install default-jre-headless
+    
+Now, there is a helpful script to automate all this for you (or you
+can read below to find out what it does):
 
-And download the latest release of Planetiler:
+    python microtiler/convert.py data.osm.pbf tiles
+
+This will make a directory of tiles, in `tiles`.  You can now also
+view these tiles by serving them to yourself:
+
+    python microtiler/serve.py tiles
+
+And navigating to http://localhost:8000/
+
+This uses a very basic style.  In the near future there will be some
+instructions for making or using a better one.
+
+### DIY tiles, part 2
+
+Download the latest release of Planetiler:
 
     wget https://github.com/onthegomap/planetiler/releases/latest/download/planetiler.jar
 
 Now you can just make some tiles with it:
 
-    java -Xmx1g -jar planetiler.jar --osm-path=77022.osm.pbf --output=77022.mbtiles --fetch-wikidata
+    java -Xmx1g -jar planetiler.jar --osm-path=77022.osm.pbf --output=77022/ --fetch-wikidata
 
 The first time you run this it will download some fairly large files
 (a bit less than a gigabyte) from some fairly slow servers, and put
-them in `data/sources`.  Once `microtiler` becomes a real tool, it
-will try to put these in a centralized cache directory for you, but
-for now, make sure to hold onto these files
-(`lake_centerline.shp.zip`, `natural_earth_vector.sqlite.zip`, and
-`water-polygons-split-3857.zip`) to avoid excessive network traffic.
+them in `data/sources`.  Now that `microtiler` has a real tool for
+nthis, it will try to put these in a centralized cache directory for
+you, but if you run Planetiler manually, make sure to hold onto these
+files (`lake_centerline.shp.zip`, `natural_earth_vector.sqlite.zip`,
+and `water-polygons-split-3857.zip`) to avoid excessive network
+traffic.
 
-This creates the tiles in MBTiles format, which is actually a SQLite
-database containing key/value and JSON metadata, some binary blobs
-(which are actually gzip-compressed tiles in some mysterious protobuf
-format), and a table mapping these binary blobs to `z,x,y`
-coordinates.
+This creates the tiles in the directory `77022`, organized in a
+hierarchy of folders with the path `z/x/y.pbf`, where `z` is the zoom
+level and `x/y` is the tile index in some derivative of EPSG:3857
+coordinates.  There is also a `metadata.json` file here.
 
-You can view these with `tileserver-gl-light`, but since it has a
-slightly broken CLI, you might want to convert them to the somewhat
-more space-efficient PMTiles format (with
-[mbutil](https://github.com/TechIdiots-LLC/mbutil) for instance) and
-view them with the [PMTiles
-viewer](https://pmtiles.io/#map=12.8/45.93975/-74.11365).
+You can also create them in MBTiles format by passing
+`--output=77022.mbtiles` instead, which is actually a SQLite database
+containing key/value and JSON metadata, some binary blobs (which are
+actually gzip-compressed tiles in some mysterious protobuf format),
+and a table mapping these binary blobs to `z,x,y` coordinates.  Or, in
+PMTiles format (yes, with `--output=77022.pmtiles`), which is itself a
+mysterious protobuf format, that you can subsequently view them with
+the [PMTiles viewer](https://pmtiles.io/#map=12.8/45.93975/-74.11365).
 
 ## Vous êtes servis!
 
@@ -142,15 +171,10 @@ of small files, this makes serving these tiles extremely efficient.
 
 Sainte-Adèle isn't in the middle of the ocean, and we don't care about
 extreme efficiency.  So we won't even bother with OpenFreeMap's tools,
-as cool as they are, and simply use `mb-util` to dump out the tiles
-and metadata:
+as cool as they are, and simply use the tiles and metadata that
+Planetiler gives us.
 
-    git clone https://github.com/TechIdiots-LLC/mbutil.git
-    python -m venv .venv && . .venv/bin/activate
-    pip install -e mbutil
-    mb-util --image_format pbf 77022.mbtiles 77022
-
-So we can just serve them with a static webserver, right?  Like
+And... we can just serve them with a static webserver, right?  Like
 [`http.server`](https://docs.python.org/3/library/http.server.html) or
 [`vite`](https://vite.dev) or whatever, right?  Well, almost...
 
@@ -163,7 +187,7 @@ application for it to find your tiles.  This is pretty easy to do, and
 while OpenFreeMap has [a
 script](https://github.com/hyperknot/openfreemap/blob/main/modules/http_host/scripts/metadata_to_tilejson.py)
 to do this, it ... doesn't work with the `metadata.json` that
-`mb-util` writes out.
+Planetiler gives us.
 
 In addition to converting the metadata, you also need to add a base
 URL for the tile data, which for no apparent reason [must be
@@ -173,7 +197,8 @@ reason, is [just raw
 HTML](https://github.com/mapbox/tilejson-spec/tree/master/3.0.0#34-attribution)
 with all the security issues that implies.
 
-Here's [a script](./microtiler/convert_metadata.py) that can do that for you:
+Here's [a script](./microtiler/convert_metadata.py) that can do that
+for you (but it will soon be integrated into convert.py):
 
     python microtiler/convert_metadata.py --base-url http://localhost:8000 \
         77022/metadata.json 77022/tiles.json
@@ -202,7 +227,14 @@ For your convenience, here's an extremely simple and
 [non-production-ready server](./microtiler/serve.py) that does exactly
 this:
 
-    python serve_tiles.py --host localhost --port 8000 --directory 77022
+    python microtiler/serve.py --directory tiles
+
+## Stylin' Tiles
+
+While what this serves is called "tiles", unlike raster tiles, you
+can't actually just look at them with an image viewer.  In fact, they
+are utterly useless without a "style" which tells your mapping
+application how to render them.
 
 ## Deployment with nginx
 
