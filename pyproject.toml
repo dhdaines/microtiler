@@ -12,7 +12,9 @@ dependencies = [
 ]
 
 [project.scripts]
-microtiler-download = "microtiler.download:main"
+microtiler-download-qc = "microtiler.download_qc:main"
+microtiler-convert = "microtiler.convert:main"
+microtiler-serve = "microtiler.serve:main"
 
 [dependency-groups]
 dev = [
