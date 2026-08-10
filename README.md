@@ -47,7 +47,9 @@ associated OpenStreetMap data, which you can easily get with [OSM by
 the Slice](https://slice.openstreetmap.us/#11.24/45.9564/-74.1461),
 either manually by drawing a rectangle or polygon around the town on
 the map, or more precisely by obtaining the actual city limits from
-[Données Québec]().  For your convenience, there's now [a
+[Données
+Québec](https://www.donneesquebec.ca/recherche/dataset/decoupages-administratifs).
+For your convenience, there's now [a
 script](./microtiler/download_qc.py) here which will just do this for
 you:
 
@@ -95,11 +97,18 @@ view these tiles by serving them to yourself:
 
 And navigating to http://localhost:8000/
 
+If you wish to edit a style with
+[Maputnik](https://maplibre.org/maputnik/) using this as your data
+source, you will need to add the `--origin` argument to allow it to
+see your tiles:
+
+    python microtiler/serve.py --origin https://maplibre.org tiles
+
 ## Deployment with nginx
 
 The server script does a little bit of fancy stuff so that MapLibre GL
 (which is annoyingly picky about its inputs and terrible at error
-reporting) understand the tiles we serve it.  You can reproduce this
+reporting) understands the tiles we serve it.  You can reproduce this
 when using `nginx` as either a static server or reverse proxy:
 
     location ~ \.pbf$ {
@@ -107,8 +116,16 @@ when using `nginx` as either a static server or reverse proxy:
              add_header Content-Encoding gzip;
     }
 
-Likely you will also have to do some monkeying around with CORS
-headers, and I still can't get Maputnik to work right (TODO!)
+However, if your actual application or map isn't at the same origin
+(for example, you are serving maps from https://tiles.mydomain.org for
+a map at https://awesome-map.com ), you will evidently need to add the
+oft-misuderstood [CORS
+headers](https://enable-cors.org/server_nginx.html), as we did above
+with the `--origin` argument, for example:
+
+    location / {
+        add_header 'Access-Control-Allow-Origin' 'https://awesome-map.com' always;
+    }
 
 ## Stylin' Tiles
 
@@ -120,10 +137,10 @@ application how to render them.
 This uses a very basic style.  In the near future there will be some
 instructions for making or using a better one.
 
+# Various gory details
+
 If you want to know how this works, or how to do it manually, ~ask
 Mike from Rona~ read on!
-
-# Various gory details
 
 Since downloading the entire Shapefile and digging around with QGIS is
 a bit slow, if you know the "Code Géographique" for the city (hint:

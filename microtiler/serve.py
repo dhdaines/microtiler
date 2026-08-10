@@ -3,14 +3,6 @@
 from http.server import SimpleHTTPRequestHandler
 
 
-class MyRequestHandler(SimpleHTTPRequestHandler):
-    def end_headers(self):
-        """Override end_headers to add Content-Encoding"""
-        if ".pbf" in self.path:
-            self.send_header("Content-Encoding", "gzip")
-        super().end_headers()
-
-
 def main():
     import argparse
     from http.server import HTTPServer
@@ -24,6 +16,9 @@ def main():
         "-p", "--port", type=int, help="Port to serve from", default=8000
     )
     parser.add_argument(
+        "--origin", type=str, help="Allow requests from this origin"
+    )
+    parser.add_argument(
         "directory", type=Path, help="Directory to serve from"
     )
 
@@ -35,6 +30,18 @@ def main():
             self.RequestHandlerClass(
                 request, client_address, self, directory=args.directory
             )
+
+    class MyRequestHandler(SimpleHTTPRequestHandler):
+        def end_headers(self):
+            """Override end_headers to add Content-Encoding"""
+            if ".pbf" in self.path:
+                self.send_header("Content-Encoding", "gzip")
+            if args.origin:
+                self.send_header("Access-Control-Allow-Origin", args.origin)
+                self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+                self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization")
+                self.send_header("Vary", "Origin")
+            super().end_headers()
 
     with MyServer((args.host, args.port), MyRequestHandler) as httpd:
         print(f"serving at {args.host}:{args.port}")
